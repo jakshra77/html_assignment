@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            width: 150%;
+            height: 100vh;
+            background: linear-gradient(to top, rgb(160, 217, 237), rgb(116, 247, 241), rgb(125, 241, 212));
+            justify-items: center;
+            align-content: center;
+            font-size: 20px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-style: italic;
+        }
+        form{
+            width: 40%;
+            height: 80%;
+            background-color: white;
+            box-shadow: 2px 2px 2px grey;
+            justify-items: center;
+            align-content: center;
+            display: flex;
+            flex-direction: column;
+            padding: 40px 60px 60px 60px;
+        }
+        input{
+            height: 10%;
+            margin: 10px 0px 20px 0px;
+        }
+        h4{
+            text-align: right;
+            
+        }
+        input[type="button"]{
+            margin-top: 10px;
+            background: linear-gradient( to right, rgb(1, 140, 254), rgb(95, 183, 245), rgb(133, 221, 243));
+            color: white;
+            font-size: 20px;
+            text-align: center;
+        }
+        .message{
+            margin-top: 10px;
+            text-align: center;
+        }
+            
+        
+        a{
+            color:rgb(95, 183, 245) ;
+            text-decoration: none;
+            font-size: 20px;
+        }
+        input:focus{
+            border: 2px solid grey;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <form action="#">
+            <h4>&times;</h4>
+            <h1 style="text-align: center;margin-bottom: 5px;">Login Form</h1>
+            <label for="">Email on Phone</label>
+            <input type="email" name="" id="">
+            <label for="">Password</label>
+            <input type="password" name="" id="">
+            <a href="#">Forget Password?</a>
+            <input type="button" value="Login">
+            
+            <div class="message">
+             Not a member? <a href="#">Signup Now</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

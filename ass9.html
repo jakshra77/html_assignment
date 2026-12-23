@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            
+            height: 80vh;
+            width: 100%;
+            
+            background-color: rgb(80, 22, 74);
+            justify-items: center;
+            align-content: center;
+            
+            padding: 0px 60px 50px 50px;
+            
+        }
+        .margin{
+            width: 900px;
+            height: 600px;
+            background-color: rgb(247, 207, 238);
+            
+        }
+        .padding{
+            width: 85%;
+            height: 85%;
+            background-color: rgb(229, 158, 221);
+            border: 70px solid rgb(216, 110, 204);
+            margin: 10px 40px 40px 64px;
+            padding: 10px 60px 100px 50px;
+            
+
+
+        }
+        .content{
+           width: 100%;
+           height: 90%;
+           background-color: rgb(120, 32, 110);
+           justify-items: center;
+           align-content: center;
+        }
+        p{
+            font-size: 25px;
+            color: white;
+            font-family: 'Times New Roman', Times, serif;
+            text-transform: capitalize;
+            font-style: italic;
+            font-weight: bold;
+        }
+        .content-Top{
+            top: 2%;
+            position: absolute;
+            font-family: 'Times New Roman', Times, serif;
+            font-style: italic;
+        }
+        .content-Bottom{
+            bottom: -2%;
+            position: absolute;
+            font-family: 'Times New Roman', Times, serif;
+            font-style: italic;
+        }
+        .content-Left{
+            position: absolute;
+            top: 350px;
+            left: 45px;
+            font-family: 'Times New Roman', Times, serif;
+            font-style: italic;
+        }
+        .content-Right{
+            top: 350px;
+            right: 59px;
+            position: absolute;
+            font-family: 'Times New Roman', Times, serif;
+            font-style: italic;
+        }
+        .content-Margin{
+            position: relative;
+            top: 60px;
+            left: 15%;
+            font-family: 'Times New Roman', Times, serif;
+            font-style: italic;
+        }
+        .content-Border{
+            position: relative;
+            top: 100px;
+            left: 20px;
+            margin-right: 100px;
+            margin-bottom: 10px;
+            font-family: 'Times New Roman', Times, serif;
+            font-style: italic;
+        
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p class="content-Top">top</p>
+        <p class="content-Bottom">Bottom</p>
+        <p class="content-Left">Left</p>
+        <p class="content-Right">Right</p>
+     <div class="margin">
+        <p class="content-Margin">Margin</p>
+     <div class="padding">
+         <p class="content-Border">Border</p>
+         <p class="content-Padding">Padding</p>
+            <div class="content">
+            
+            </div>
+        </div>
+     </div>   
+    </div>
+</body>
+</html>
